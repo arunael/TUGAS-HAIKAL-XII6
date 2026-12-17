@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -62,8 +63,17 @@ body {
     padding-bottom: 8px;
 }
 
+.sidebar h4 {
+    font-size: 15px;
+    letter-spacing: 2px;
+    color: #d8bd85;
+    margin: 30px 0 15px;
+    border-bottom: 1px solid #b49b6d;
+    padding-bottom: 8px;
+}
+
 .sidebar p {
-    font-family: Arial, sans-serif;
+    font-family: 'Times New Roman', serif;
     font-size: 13px;
     line-height: 1.8;
 }
@@ -80,6 +90,7 @@ body {
 }
 
 .header h1 {
+    font-family: 'Garamond', serif;
     font-size: 32px;
     line-height: 1.2;
     color: #244333;
@@ -88,7 +99,7 @@ body {
 
 .header p {
     margin-top: 10px;
-    font-family: Arial, sans-serif;
+    font-family: 'Times New Roman', serif;
     font-size: 12px;
     letter-spacing: 3px;
     color: #a18755;
@@ -114,8 +125,9 @@ body {
     margin-top: 8px;
 }
 
-.section p, .section li {
-    font-family: Arial, sans-serif;
+.section p,
+.section li {
+    font-family: 'Times New Roman', serif;
     font-size: 13px;
     line-height: 1.8;
     color: #555b53;
@@ -146,10 +158,11 @@ body {
     color: #36513d;
     padding: 8px 11px;
     border-radius: 4px;
-    font-family: Arial, sans-serif;
+    font-family: 'Times New Roman', serif;
     font-size: 11px;
 }
 
+/* RESPONSIVE */
 @media(max-width: 650px) {
     .cv-container {
         grid-template-columns: 1fr;
@@ -164,6 +177,7 @@ body {
     }
 }
 
+/* PRINT */
 @media print {
     body {
         background: white;
@@ -225,7 +239,6 @@ body {
 
     </aside>
 
-
     <!-- MAIN CONTENT -->
     <main class="main-content">
 
@@ -248,32 +261,31 @@ body {
             </p>
         </section>
 
-        
-<section class="section">
-    <h2>ORGANIZATIONAL EXPERIENCE</h2>
+        <section class="section">
+            <h2>ORGANIZATIONAL EXPERIENCE</h2>
 
-    <div class="organization">
-        <h4>PADUS SMA KP BALEENDAH</h4>
-        <p><b>Ketua Umum (Chairperson)</b></p>
-        <p>
-            Memimpin dan mengoordinasikan anggota organisasi,
-            mengelola kegiatan serta program kerja,
-            membangun kerja sama tim, dan bertanggung
-            jawab atas keberlangsungan organisasi.
-        </p>
-    </div>
+            <div class="organization">
+                <h4>PADUS SMA KP BALEENDAH</h4>
+                <p><b>Ketua Umum (Chairperson)</b></p>
+                <p>
+                    Memimpin dan mengoordinasikan anggota organisasi,
+                    mengelola kegiatan serta program kerja,
+                    membangun kerja sama tim, dan bertanggung
+                    jawab atas keberlangsungan organisasi.
+                </p>
+            </div>
 
-    <div class="organization">
-        <h4>ENGLISH CLUB</h4>
-        <p><b>Sekretaris (Secretary)</b></p>
-        <p>
-            Mengelola administrasi organisasi,
-            menyusun dan mendokumentasikan kegiatan,
-            mencatat hasil rapat, serta membantu
-            koordinasi dan komunikasi internal organisasi.
-        </p>
-    </div>
-</section>
+            <div class="organization">
+                <h4>ENGLISH CLUB</h4>
+                <p><b>Sekretaris (Secretary)</b></p>
+                <p>
+                    Mengelola administrasi organisasi,
+                    menyusun dan mendokumentasikan kegiatan,
+                    mencatat hasil rapat, serta membantu
+                    koordinasi dan komunikasi internal organisasi.
+                </p>
+            </div>
+        </section>
 
         <section class="section">
             <h2>SKILLS & ABILITIES</h2>
@@ -308,4 +320,4 @@ body {
 </div>
 
 </body>
-  </html>
+</html>
